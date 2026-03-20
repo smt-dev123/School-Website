@@ -1,0 +1,62 @@
+# Frontend
+# Nuxt dev/build outputs
+frontend/.output
+frontend/.data
+frontend/.nuxt
+frontend/.nitro
+frontend/.cache
+frontend/dist
+
+# Node dependencies
+frontend/node_modules
+
+# Logs
+frontend/logs
+frontend/*.log
+
+# Misc
+frontend/.DS_Store
+frontend/.fleet
+frontend/.idea
+
+# Local env files
+frontend/.env
+frontend/.env.*
+frontend/!.env.example
+
+# Admin Dashboard
+backend/.phpunit.cache
+backend/bootstrap/ssr
+backend/node_modules
+backend/public/build
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/pail
+backend/resources/js/actions
+backend/resources/js/routes
+backend/resources/js/wayfinder
+backend/vendor
+backend/.DS_Store
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/.phpactor.json
+backend/.phpunit.result.cache
+backend/Homestead.json
+backend/Homestead.yaml
+backend/npm-debug.log
+backend/yarn-error.log
+backend/auth.json
+backend/.fleet
+backend/.idea
+backend/.nova
+backend/.vscode
+backend/.zed
+
+# IDEs
+.idea
+.vscode
+
+# Backups
+backend (Copy)

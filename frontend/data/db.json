@@ -1,0 +1,144 @@
+{
+  "infomations": [
+    {
+      "id": "1",
+      "title": "កាលបរិច្ឆេទឈប់សម្រាកសម្រាប់ការដាក់ពាក្យដំបូង",
+      "content": "រំលឹកថាពាក្យសុំសម្រេចចិត្តដំបូងត្រូវតែដាក់ជូននៅចុងខែនេះ... ",
+      "tag": ["1", "2"],
+      "is_active": true,
+      "imageId": "4",
+      "created_at": "01/01/2025",
+      "updated_at": "01/01/2025"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "1",
+      "name": "លុយ សុមាត្រា",
+      "gender": "ប្រុស",
+      "position": "គ្រូបង្រៀន",
+      "imageId": "1",
+      "contact": {
+        "phone": "012 459 825",
+        "email": "smt@rolous.edu",
+        "department": "ផ្នែករដ្ឋបាល (១០១)"
+      },
+      "about": "លោក លុយ សុមាត្រា គឺជាគ្រូបង្រៀនអប់រំដ៏មានបទពិសោធន៍ ដែលមានការប្តេជ្ញាចិត្តយ៉ាងមុតមាំចំពោះភាពជោគជ័យរបស់សិស្ស។ មានបទពិសោធន៍ជាង ៥ ឆ្នាំ ក្នុងវិស័យអប់រំ។"
+    }
+  ],
+
+  "educations": [
+    {
+      "id": "1",
+      "teacherId": "1",
+      "degree": "បរិញ្ញាបត្រវិទ្យាសាស្រ្ដកុំព្យូទ័រ",
+      "school": "សាកលវិទ្យាល័យអង្គរ",
+      "year": "២០២៥"
+    }
+  ],
+
+  "experiences": [
+    {
+      "id": "1",
+      "teacherId": "1",
+      "position": "គ្រូបង្រៀន",
+      "school": "អនុវិទ្យាល័យហ៊ុនសែនរលួស",
+      "period": "01/01/2025"
+    },
+    {
+      "id": "2",
+      "teacherId": "1",
+      "position": "គ្រូបង្រៀន",
+      "school": "អនុវិទ្យាល័យហ៊ុនសែនរលួស",
+      "period": "01/01/2025"
+    },
+    {
+      "id": "3",
+      "teacherId": "1",
+      "position": "គ្រូបង្រៀន",
+      "school": "អនុវិទ្យាល័យហ៊ុនសែនរលួស",
+      "period": "01/01/2025"
+    }
+  ],
+
+  "blogs": [
+    {
+      "id": "1",
+      "title": "ការរៀន",
+      "content": "គ្រូបង្រៀន",
+      "tag": ["1", "2"],
+      "imageId": "4",
+      "created_at": "01/01/2025",
+      "updated_at": "01/01/2025"
+    }
+  ],
+  
+  "practices": [
+    {
+      "id": "1",
+      "title": "ការរៀន IOT",
+      "content": "សិស្សថ្នាក់ទី៩",
+      "tag": ["1", "2"],
+      "is_active": true,
+      "imageId": "4",
+      "created_at": "01/01/2025",
+      "updated_at": "01/01/2025"
+    }
+  ],
+
+  "slides": [
+    {
+      "id": "1",
+      "name": "រូបទី១",
+      "index": 1,
+      "imageId": "2"
+    },
+    {
+      "id": "2",
+      "name": "រូបទី២",
+      "index": 2,
+      "imageId": "3"
+    }
+  ],
+
+  "images": [
+    {
+      "id": "1",
+      "image": "https://scontent.fpnh11-1.fna.fbcdn.net/v/t39.30808-6/550575402_1497555994578866_1092853810458993332_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=ORCJJyk2H74Q7kNvwGf672i&_nc_oc=AdlUyvkjPfkoyJKLqy6e9KNbl5gRrkSZRzBG4i2QZt4tS7DtYyaeE9Lf6nDnsE0g1yM&_nc_zt=23&_nc_ht=scontent.fpnh11-1.fna&_nc_gid=pm8QmgoxgGEa1IIP_tTlnA&oh=00_Afkhb6KCdE1vApVkEQsoy8kVf4xaexRqyxilFtCWUcNK2A&oe=69400461",
+      "description": "លុយ សុមាត្រា"
+    },
+    {
+      "id": "2",
+      "image": "https://api.saladigital.org/public/orgs/6633190c3604bd5053dda4dd/images/61fb952d-da1f-4ba2-8c91-9710e8f40703.png",
+      "description": "slide 1"
+    },
+    {
+      "id": "3",
+      "image": "https://sala.moeys.gov.kh/_next/image?url=https%3A%2F%2Fapi.weteka.org%2Fpublic%2Forgs%2F68107d80b6cd11f124fe8f3a%2Fimages%2F9c7d6ea8-ab0f-427a-9b23-1f144764893e.image%5B1%5D&w=1920&q=75",
+      "description": "slide 2"
+    },
+    {
+      "id": "4",
+      "image": "https://sala.moeys.gov.kh/_next/image?url=https%3A%2F%2Fapi.weteka.org%2Fpublic%2Forgs%2F68107d80b6cd11f124fe8f3a%2Fimages%2F9c7d6ea8-ab0f-427a-9b23-1f144764893e.image%5B1%5D&w=1920&q=75",
+      "description": "រូបផុស"
+    }
+  ],
+
+  "tags": [
+    {
+      "id": "1",
+      "title": "IoT",
+      "description": "IoT"
+    },
+    {
+      "id": "2",
+      "title": "CLUB",
+      "description": "CLUB"
+    },
+     {
+      "id": "3",
+      "title": "ICT",
+      "description": "ICT"
+    }
+  ]
+}
